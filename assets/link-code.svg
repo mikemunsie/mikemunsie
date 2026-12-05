@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="142" viewBox="0 0 960 142" role="img" aria-label="Code + Projects">
   <title>Code + Projects</title>
-  <rect width="960" height="142" rx="2" fill="#1a1a1c" stroke="#393838" stroke-width="1"/>
+  <rect width="960" height="142" rx="2" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
   <rect x="0" y="0" width="4" height="142" fill="#ff6552"/>
   <text x="36" y="36" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="2.4" fill="#aaa7a2">PORTFOLIO</text>
   <text x="36" y="76" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-1.6" fill="#eeeae2">Code + Projects</text>
