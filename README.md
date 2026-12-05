@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://mikemunsie.github.io/">
-    <img src="./assets/link-code.svg" alt="Code + Projects — My coding portfolio with projects all the way back to 2003." width="100%" />
+    <img src="./assets/link-code.svg" alt="Munstrocity — My coding portfolio with projects all the way back to 2003." width="100%" />
   </a>
 </p>
 
