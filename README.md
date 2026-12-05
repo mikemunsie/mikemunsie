@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://locations.munstrography.com/auth/dashboard/home">
+  <a href="https://locations.munstrography.com">
     <img src="./assets/link-photoscout.svg" alt="PhotoScout is a community for finding and saving great photo locations." width="100%" />
   </a>
 </p>
