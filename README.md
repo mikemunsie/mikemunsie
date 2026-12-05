@@ -4,6 +4,12 @@
   Bump ?v= on asset URLs when images change — GitHub's camo proxy caches aggressively.
 -->
 
+### Hello World,
+
+I'm Mike. I'm a Software developer by day and an automotive photographer by night. Check out the links below to learn more about me and what I've been working on.
+
+---
+
 <p align="center">
   <a href="https://mikemunsie.github.io/">
     <img src="./assets/link-code.svg?v=20261205-1" alt="Munstrocity — My coding portfolio with projects all the way back to 2003." width="100%" />
