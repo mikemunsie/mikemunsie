@@ -10,13 +10,11 @@ I'm Mike. I'm a Software developer by day and an automotive photographer by nigh
 
 ---
 
-<p align="center">
-  <a href="https://mikemunsie.github.io/">
-    <img src="./assets/link-code.svg?v=20261205-2" alt="Munstrocity — Code + Projects" width="100%" />
-  </a>
-</p>
+### Coding Portfolio
 
-My coding portfolio with projects all the way back to 2003.
+[mikemunsie.github.io](https://mikemunsie.github.io/) — My coding portfolio with projects all the way back to 2003.
+
+### Projects
 
 <p align="center">
   <a href="https://munstrography.com">
